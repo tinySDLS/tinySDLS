@@ -4,7 +4,7 @@ An open-source, driver-agnostic C99 library that implements the CCSDS 355.0-B-2 
 
 ## Status
 
-project in the planning
+Project in the planning phase.
 
 ## Planned scope
 
